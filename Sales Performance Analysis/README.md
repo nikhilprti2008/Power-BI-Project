@@ -45,33 +45,16 @@ A single table (`sales_data`) of roughly **5,000 orders** from about **2,000 uni
 
 **DAX measures:** `Total Sales`, `Total Profit`, `Unique Customers`, `sales target`
 
-> *Add the dataset source and the exact row count before publishing.*
 
 ---
 
-## 📑 Report Structure (19 pages)
-
+## 📑 Report Structure 
 | Page | Analysis | Visual used |
 |---|---|---|
-| **Q1** | **Overall Sales Performance Dashboard** | KPI cards vs target, treemap, donut, pie, map, bar and 100% stacked charts, 6 slicers |
-| Q2 | Sales by region (sales vs net sales) | Clustered bar |
-| Q3 | Sales contribution by product category | Donut |
-| Q4 | Monthly sales trend | Line chart (quarter → month) |
-| Q5 | Sales by customer segment | Clustered column |
-| Q6 | Product subcategory performance | Treemap (category → subcategory) |
-| Q7 | Online vs other sales channels | Clustered bar (sales and profit) |
-| Q8 | Discount vs sales | Line and clustered column |
-| Q9 | Profitability across categories | Clustered column |
-| Q10 | Geographic sales distribution | Map + city slicer |
-| Q11 | Payment-method preference | Donut + table + card |
-| Q12 | Shipping duration vs customer satisfaction | Scatter plot + slicer |
-| Q13 | Returned orders by category | 100% stacked column |
-| Q14 | Customer satisfaction by category | 100% stacked bar + slicer |
-| Q15 | Detailed order performance report | Order-level table with conditional formatting |
-| Q16 | Product × region performance matrix | Matrix (sales, profit, net sales) |
-| Q17 | Customer-level purchasing patterns | Bar chart (top customers) |
-| **19** | **Regional Performance Report** | Map, city × category matrix, order table, bar chart, region slicer |
-| **20** | **Advanced Sales Storytelling Dashboard** | 9 KPI cards, area trend, map, treemap, matrix, city / subcategory / channel slicers |
+| **1** | **Overall Sales Performance Dashboard** | KPI cards vs target, treemap, donut, pie, map, bar and 100% stacked charts, 6 slicers |
+| 2 | Sales by region (sales vs net sales) 
+| 3 | Sales contribution by product category
+
 
 **In total:** about **50 charts, cards and tables** plus **13 slicers**, on a custom blue-themed layout with icons, backgrounds and an insights text box on most pages.
 
@@ -107,13 +90,6 @@ A single table (`sales_data`) of roughly **5,000 orders** from about **2,000 uni
 - **Navigation:** action buttons and a "Select the following options" guide on the dashboards.
 - **Data storytelling:** each page has a short written takeaway.
 
----
-
-## 🛠️ How to Open
-
-1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
-2. Open `Sales_Performance_DashBoard.pbix`.
-3. Start on **Q1** (overview), then use the page tabs, or go to the last two pages for the storytelling views.
 
 ---
 
@@ -123,13 +99,10 @@ A single table (`sales_data`) of roughly **5,000 orders** from about **2,000 uni
 
 ---
 
-## 📝 CV / Resume Bullets (copy-paste)
-
-**Project line**
 > **Sales Performance Dashboard** | Power BI, DAX
 > Built a 19-page interactive Power BI report analysing about 5,000 orders (₹2.68 crore in sales, ₹89.9 lakh in profit) across regions, categories, channels, customer segments and payment methods.
 
-**Bullet options (pick 3–4)**
+
 - Wrote DAX measures (Total Sales, Total Profit, Unique Customers, Sales Target) to drive KPI cards, goal-variance indicators and cross-filtered dashboards.
 - Designed an overview dashboard, a regional report and a storytelling dashboard with maps, treemaps, matrices, and 13 slicers for self-service exploration.
 - Found that Technology leads sales (27%) while Office Supplies leads profit, that the Online channel brings in about 57% of sales (₹15.2M of ₹26.79M), and that UPI is the top payment method (36%).
