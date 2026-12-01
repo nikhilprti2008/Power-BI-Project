@@ -10,7 +10,7 @@ An end-to-end **Power BI** project that analyses how college students earn, rece
 ## 📸 Dashboard Preview
 
 ### Student Financial Health Dashboard
-![Student Financial Health Dashboard](images/student-financial-health-dashboard.png)
+![Student Financial Health Dashboard](student-financial-health-dashboard.png)
 
 ### Student Spending Intelligence
 ![Student Spending Intelligence](images/student-spending-intelligence.png)
